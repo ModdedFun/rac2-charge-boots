@@ -1,0 +1,120 @@
+{
+  "format": 2,
+  "id": "rac2-charge-boots",
+  "name": "Charge Boots",
+  "version": "0.2.0",
+  "description": "Steer the Charge Boots from launch, hold their launch speed, and choose which weapons can fire without ending the charge.",
+  "license": "GPL-3.0-or-later",
+  "api": "1.36",
+  "multiplayer": "gameplay",
+  "games": {
+    "rac2": [
+      "pal",
+      "ntsc",
+      "ntsc2"
+    ]
+  },
+  "hooks": [
+    "rac2.player.approach_speed"
+  ],
+  "settings": [
+    {
+      "key": "ryno_ii",
+      "name": "TELT II / RYNO II",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "blitz_gun",
+      "name": "Blitz Gun",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "bomb_glove",
+      "name": "Bomb Glove",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "bouncer",
+      "name": "Bouncer",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "decoy_glove",
+      "name": "Decoy Glove",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "gravity_bomb",
+      "name": "Gravity Bomb",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "hoverbomb_gun",
+      "name": "Hoverbomb Gun",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "lancer",
+      "name": "Lancer",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "minirocket_tube",
+      "name": "Minirocket Tube",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "miniturret_glove",
+      "name": "Miniturret Glove",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "pulse_rifle",
+      "name": "Pulse Rifle",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "spiderbot_glove",
+      "name": "Spiderbot Glove",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "tesla_claw",
+      "name": "Tesla Claw",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    },
+    {
+      "key": "zodiac",
+      "name": "Zodiac",
+      "type": "bool",
+      "default": false,
+      "section": "Fire while charging"
+    }
+  ]
+}
