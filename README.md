@@ -1,6 +1,6 @@
 # Charge Boots
 
-Windows x64 add-on for Ratchet & Clank 2 on PAL and both NTSC-U revisions. PAL was tested in-game. The NTSC-U builds use the matching OpenRAC addresses and 60 Hz timings.
+Windows x64 add-on for Ratchet & Clank 2 on PAL and both NTSC-U revisions. PAL was tested in-game. The NTSC-U builds use the matching OpenRAC addresses and 60 Hz timings. In-game tests for the two NTSC-U revisions are pending.
 
 Double-tap and hold the charge button as usual. The left stick steers from launch, and the boots keep their burst speed through the cruise. Release the charge button to stop.
 
